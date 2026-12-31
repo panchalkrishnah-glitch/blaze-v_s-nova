@@ -1,0 +1,8 @@
+{
+  "name": "Bow Bashers",
+  "description": "A charming turn-based Bowmasters-style archery duel featuring Blaze and Nova with realistic wind physics, power-ups, cute character animations, and live chatbot banter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
